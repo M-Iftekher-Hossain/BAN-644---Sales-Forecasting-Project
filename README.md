@@ -1,0 +1,1 @@
+This project applies statistical and machine learning techniques to forecast future sales based on historical data. It demonstrates data preprocessing, feature engineering, model training, and evaluation to support business decision-making.
